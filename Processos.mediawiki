@@ -26,9 +26,9 @@ Processo Principal(https://github.com/MinhaSaude/minhaSaude/tree/master/docs/pro
   4.2 Preparar dados de Teste
   4.3 Executar Teste
   4.4 Comparar Resultados para casos de Teste
-  4.6 Encaminhar para o Desenvolvimento
-  4.7 Monitoramento
-  4.8 Criar documento de Aceite
+  4.5 Encaminhar para o Desenvolvimento
+  4.6 Monitoramento
+  4.7 Criar documento de Aceite
 5.Processo Solicitação de Mudança(https://github.com/MinhaSaude/minhaSaude/tree/master/docs/processos/processo%20de%20solicita%C3%A7%C3%A3o%20de%20mudan%C3%A7a)
   5.1 Abrir solicitação de mudança no sistema
   5.2 Analisar S.M.S 
