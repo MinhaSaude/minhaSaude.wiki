@@ -1,3 +1,10 @@
+# Bem vindo à Wiki do MinhaSaúde.
+
+Aqui estão organizados todos os Templates e Planos para o projeto elaborados por membros da Minha Saúde - grupo de estudantes do 5º período de Analise e desenvolvimento da Universidade Católica de Goiás.
+
+Acesse a barra lateral para navegar pelas páginas da Wiki do MinhaSaúde.
+
+
 # Documentação:
 
 * [Requisitos](https://drive.google.com/open?id=0ByiDi-nlXfgVcUoybnFzQXNNUlk)
